@@ -3,6 +3,7 @@
 ## Free Tools
 
 - [Token Checkup](https://yurukusa.github.io/cc-safe-setup/token-checkup.html) — 5-question token waste diagnostic
+- [Version Check](https://yurukusa.github.io/cc-safe-setup/version-check.html) — Is your CC version affected by token inflation?
 - [Cache Health](https://yurukusa.github.io/cc-safe-setup/cache-health.html) — Paste /cost output for instant cache diagnosis
 - [Security Checkup](https://yurukusa.github.io/cc-safe-setup/security-checkup.html) — 6-question vulnerability scan
 - [Hook Selector](https://yurukusa.github.io/cc-safe-setup/hook-selector.html) — Find your ideal hook set
@@ -22,4 +23,8 @@ Full guide: **[Token Book](https://yurukusa.github.io/cc-safe-setup/token-book.h
 
 
 
-665 hooks, 9,200+ tests. [Docs](https://yurukusa.github.io/cc-safe-setup/)
+667 hooks, 9,200+ tests. [Docs](https://yurukusa.github.io/cc-safe-setup/)
+
+## Guides
+
+- **[Token Optimization Guide](Token-Optimization-Guide)** — Free fixes for token waste + known issues (April 2026)
