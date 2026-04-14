@@ -28,3 +28,4 @@ Full guide: **[Token Book](https://yurukusa.github.io/cc-safe-setup/token-book.h
 ## Guides
 
 - **[Token Optimization Guide](Token-Optimization-Guide)** — Free fixes for token waste + known issues (April 2026)
+- **[Claude Code Token FAQ](Claude-Code-Token-FAQ)** — Common token problems with quick solutions
