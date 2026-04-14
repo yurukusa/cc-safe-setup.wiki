@@ -29,3 +29,4 @@ Full guide: **[Token Book](https://yurukusa.github.io/cc-safe-setup/token-book.h
 
 - **[Token Optimization Guide](Token-Optimization-Guide)** — Free fixes for token waste + known issues (April 2026)
 - **[Claude Code Token FAQ](Claude-Code-Token-FAQ)** — Common token problems with quick solutions
+- **[CLAUDE.md Best Practices](CLAUDE-md-Best-Practices)** — Write a CLAUDE.md that saves tokens (5 patterns)
