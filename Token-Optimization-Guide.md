@@ -58,6 +58,22 @@ Installs 8 safety hooks including large-read-guard (warns on 100KB+ files) and d
 
 Sessions left open in other terminals continue making API calls (auto-compacts, retros, hook processing). One case: background sessions consumed 78% of quota. **Exit unused sessions with `/exit`.**
 
+## Opus 4.7 Token Crisis (April 2026)
+
+Opus 4.7 introduced severe token regressions. See the full [Opus 4.7 Survival Guide](https://yurukusa.github.io/cc-safe-setup/opus-47-survival-guide.html) (22 sections, 38+ Issues).
+
+Key problems:
+- **4x token consumption** — Same tasks cost 4x more ([#49541](https://github.com/anthropics/claude-code/issues/49541))
+- **cache_read billed at full rate** — Anthropic confirmed documentation mismatch ([#49302](https://github.com/anthropics/claude-code/issues/49302))
+- **Prompt cache destroyed every turn** — Internal `smoosh` function breaks cache prefixes ([#49585](https://github.com/anthropics/claude-code/issues/49585))
+- **Max 20x plan burns 50% in 1.5 days** — Even the highest tier isn't safe ([#50325](https://github.com/anthropics/claude-code/issues/50325))
+- **Subagent 40-60% refusal rate** — Malware false positive wastes 20-40K tokens/session ([#49363](https://github.com/anthropics/claude-code/issues/49363))
+
+**Fix:** `claude --model claude-opus-4-6` or install Opus 4.7 protections:
+```bash
+npx cc-safe-setup --opus47
+```
+
 ## Full Guide
 
 For comprehensive optimization (CLAUDE.md patterns, hook design, subagent strategy, workflow design, real measurements):
