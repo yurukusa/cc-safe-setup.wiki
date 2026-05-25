@@ -74,6 +74,10 @@ How the hook works: separates user-originated authorization from sub-agent-origi
 
 The [Sub-Agent Failure Self-Audit](https://htmlpreview.github.io/?https://gist.githubusercontent.com/yurukusa/c87e440b6d0ccf8b464d53685a3a30f6/raw/sub-agent-self-audit.html) is a single-HTML interactive tool (no signup, no telemetry, MIT). Twelve symptom checkboxes (three per sub-pattern); returns per-pattern HIT / AT-RISK / SAFE classification, the matching hook from cc-safe-setup, the free preview chapter, and the related GitHub issues.
 
+## Estimate the monthly cost (5 sliders)
+
+The [Sub-Agent Failure Cost Calculator](https://htmlpreview.github.io/?https://gist.githubusercontent.com/yurukusa/1eabc4fee7f3dfb21f083383b53f2f2a/raw/subagent-failure-cost-calculator.html) is a single-HTML estimator (no signup, MIT). Five sliders (dispatches/day, average cost/dispatch, failure rate, recovery hours per incident, engineer hourly cost) compute monthly USD waste from silent sub-agent failures, with per-pattern breakdown and the matching cc-safe-setup hook for each pattern. Useful for the operator who wants to justify installing the four hooks to their team or themselves with a number rather than a worry.
+
 ## Free long-form reference (English meta-analysis, 2,270 words)
 
 The [four sub-patterns long-form Gist](https://gist.github.com/yurukusa/9857a9ed407696ba8483b354917ff161) walks through the cluster as a single architectural shape, the operator-vs-harness boundary mapping, and the receipt-persistence layer that the four hooks share.
