@@ -1,0 +1,1 @@
+cc-safe-setup is an independent operator-side defense toolkit for Claude Code. MIT-licensed hooks and tests. Not affiliated with Anthropic. Issues and PRs welcome on the [main repo](https://github.com/yurukusa/cc-safe-setup).
