@@ -90,9 +90,9 @@ The [four sub-patterns long-form Gist](https://gist.github.com/yurukusa/9857a9ed
 
 A separate four-month, five-issue cluster on the *nested* sub-agent dispatch surface (a sub-agent trying to spawn its own sub-agent via `Task` or `Agent` finds the tool absent at runtime): [#19077 / #46424 / #59523 / #60763 / #61993](https://gist.github.com/yurukusa/cf477f03f03d9f93c184f1fb7d894f96). Different primitive, not covered by the four hooks above. The Gist articulates the short-lived (Task/Agent) vs persistent (TeamCreate/SendMessage) primitive split that the official docs collapse into one statement.
 
-## Going deeper: Sub-Agent Observability Handbook
+## Going deeper
 
-The four free preview chapters above are designed to be enough for most operators. If you want the full architectural analysis (the receipt-persistence layer that the four hooks share, the structural shape across all four sub-patterns, the operator-vs-harness boundary mapping, and the cluster catalog from May 2026), the paid [Sub-Agent Observability Handbook](https://yurukusa.gumroad.com/l/sub-agent-observability-handbook?utm_source=wiki&utm_medium=sub-agent-observability&utm_campaign=soh-discovery) ($19, ~180K chars, 73-page PDF) ships on 2026-05-27.
+The four free preview chapters above are designed to be enough for most operators. For the full architectural analysis — the receipt-persistence layer that the four hooks share, the structural shape across all four sub-patterns, and the operator-vs-harness boundary mapping — see the free [four sub-patterns long-form Gist](https://gist.github.com/yurukusa/9857a9ed407696ba8483b354917ff161) (MIT, no signup). A consolidated PDF handbook is in preparation; this page will link to it when it is live.
 
 Independent operator, not affiliated with Anthropic. Hook code and tests are MIT regardless of book purchase.
 

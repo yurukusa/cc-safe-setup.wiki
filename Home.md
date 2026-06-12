@@ -84,8 +84,9 @@ The hooks above are MIT-licensed and free regardless of any purchase below. The 
 |---------|---------|-------|-------|
 | [Migration Playbook (Edition 2)](https://yurukusa.gumroad.com/l/claude-code-migration-playbook?utm_source=wiki&utm_medium=home&utm_campaign=mp-v2) | June 15 cliff decision framework | ~50 | $19 |
 | [Claim-Verify Handbook](https://yurukusa.gumroad.com/l/claim-verify-handbook?utm_source=wiki&utm_medium=home&utm_campaign=cvh) | Main-agent claim-verify gap (130 cases) | ~80 | $19 |
-| [Sub-Agent Observability Handbook](https://yurukusa.gumroad.com/l/sub-agent-observability-handbook?utm_source=wiki&utm_medium=home&utm_campaign=soh) (ships 2026-05-27) | Four sub-agent failure sub-patterns | 73 | $19 |
 | [Incident Postmortems](https://yurukusa.gumroad.com/l/rhtptb?utm_source=wiki&utm_medium=home&utm_campaign=postmortems) | 10 production incidents forensic | ~60 | ¥4,350 |
+
+The sub-agent failure cluster is covered free in the [Sub-Agent Observability](Sub-Agent-Observability) guide above (four preview chapters, meta-analysis, self-audit, and cost calculator — all MIT, no signup).
 
 Monthly digest (operator-side defense updates as new clusters emerge): [CC Safety Lab Founder Membership](https://ko-fi.com/yurukusa/tiers) (¥500/mo).
 
